@@ -1,0 +1,19 @@
+# devkitPro build output
+build/
+*.3dsx
+*.cia
+*.smdh
+*.elf
+*.lst
+*.map
+
+# Game files — never commit copyrighted assets
+romfs/data/
+*.win
+data.win
+gamedata/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
