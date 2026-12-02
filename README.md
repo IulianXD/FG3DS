@@ -34,6 +34,10 @@ Requires a console running custom firmware (Luma3DS).
 
 Requires [devkitPro](https://devkitpro.org/) with devkitARM, libctru and citro2d/citro3d. Build instructions will be added once there is code to build.
 
+## AI disclosure
+
+FG3DS uses AI assistance (Claude) for parts of the content converter and a small portion of the game content. AI was also used to write this README and set up the repository. All code is reviewed and tested by me on real hardware (2DS, Old 3DS and New 3DS XL) before any release.
+
 ## Legal
 
 FG3DS is not affiliated with or endorsed by HopFrog or Humble Games. Forager and all related assets are the property of their respective owners. Please support the developers by buying the game.
